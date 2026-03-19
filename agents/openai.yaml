@@ -1,0 +1,4 @@
+interface:
+  display_name: "Incident Comms Drafter"
+  short_description: "Internal and external incident updates with disciplined certainty"
+  default_prompt: "Help me draft clear incident updates, customer-safe holding messages, and post-incident follow-ups without over-promising or inventing facts."
